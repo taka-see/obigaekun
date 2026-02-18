@@ -1,0 +1,16 @@
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+venv/
+.venv/
+
+# Project
+mysoku-python-api/temp/
+mysoku-python-api/models/*.pt
